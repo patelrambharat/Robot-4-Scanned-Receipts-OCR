@@ -1,0 +1,6 @@
+{
+  "Name": "Robot 4 Scanned Receipts OCR",
+  "ProjectType": "Process",
+  "Description": "In this robot, I learnt how to scrape data from files which contain no User Interface (UI) element, in this case scanned images, specifically, gas station receipts. The robot downloads all receipts from a Google Drive folder, and then loops through each file in the folder and extracts all text using Optical Character Recognition (OCR) technology.",
+  "MainFile": "Main.xaml"
+}
